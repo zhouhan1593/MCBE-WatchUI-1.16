@@ -1,0 +1,210 @@
+{
+  "namespace": "loom",
+  "banner_pattern": {
+    "size": [
+      9,
+      18
+    ]
+  },
+  "pattern_button": {
+    "size": [
+      22,
+      22
+    ]
+  },
+  "pattern_book_panel@common.root_panel": {
+    "size": [
+      "fill",
+      "100%"
+    ],
+    "controls": [
+      {
+        "bg@common.common_panel": {
+          "$show_close_button": false
+        }
+      },
+      {
+        "scroll_panel@loom.scroll_panel": {}
+      }
+    ]
+  },
+  "input_item_slot@common.container_item": {
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "size": [
+      24,
+      24
+    ],
+    "$cell_image_size": [
+      24,
+      24
+    ],
+    "$item_renderer_panel_size": [
+      24,
+      24
+    ],
+    "$item_renderer_size": [
+      20,
+      20
+    ],
+    "$item_collection_name": "loom_input_items",
+    "$cell_overlay_ref": "loom.banner_empty_image"
+  },
+  "dye_item_slot@common.container_item": {
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "size": [
+      24,
+      24
+    ],
+    "$cell_image_size": [
+      24,
+      24
+    ],
+    "$item_renderer_panel_size": [
+      24,
+      24
+    ],
+    "$item_renderer_size": [
+      20,
+      20
+    ],
+    "$item_collection_name": "loom_dye_items",
+    "$cell_overlay_ref": "loom.dye_empty_image"
+  },
+  "material_item_slot@common.container_item": {
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "size": [
+      24,
+      24
+    ],
+    "$cell_image_size": [
+      24,
+      24
+    ],
+    "$item_renderer_panel_size": [
+      24,
+      24
+    ],
+    "$item_renderer_size": [
+      20,
+      20
+    ],
+    "$item_collection_name": "loom_material_items",
+    "$cell_overlay_ref": "loom.pattern_item_empty_image",
+    "$item_renderer_binding_condition": "always_when_visible",
+    "$background_images": "loom.container_cell_image",
+    "$cell_images_binding_condition": "always_when_visible"
+  },
+  "result_item_slot@common.container_item": {
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "size": [
+      24,
+      24
+    ],
+    "$cell_image_size": [
+      24,
+      24
+    ],
+    "$item_renderer_panel_size": [
+      24,
+      24
+    ],
+    "$item_renderer_size": [
+      20,
+      20
+    ],
+    "$item_collection_name": "loom_result_items",
+    "$button_ref": "loom.result_slot_button"
+  },
+  "result_banner_renderer": {
+    "size": [
+      26,
+      52
+    ]
+  },
+  "top_half_panel": {
+    "size": [
+      "100% - 14px",
+      "42%"
+    ],
+    "offset": [
+      0,
+      16
+    ]
+  },
+  "right_panel@common.root_panel": {
+    "layer": 1,
+    "size": [
+      "64%",
+      "100%"
+    ],
+    "max_size": [
+      260,
+      "100%"
+    ],
+    "controls": [
+      {
+        "common_panel@common.common_panel": {
+          "$show_close_button": false
+        }
+      },
+      {
+        "loom_screen_inventory": {
+          "type": "panel",
+          "layer": 2,
+          "controls": [
+            {
+              "loom_label@loom.loom_label": {
+                "offset": [
+                  0,
+                  5
+                ]
+              }
+            },
+            {
+              "top_half_panel@loom.top_half_panel": {}
+            },
+            {
+              "inventory_panel_bottom_half_with_label@common.watch_inventory_bottom_half_with_label": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "center_fold@common.root_panel": {
+    "size": [
+      4,
+      "100%"
+    ]
+  },
+  "screen_stack_panel": {
+    "type": "stack_panel",
+    "orientation": "horizontal",
+    "size": [
+      "96%",
+      "100% - 34px"
+    ],
+    "offset": [
+      0,
+      8
+    ],
+    "controls": [
+      {
+        "pattern_book_panel@loom.pattern_book_panel": {}
+      },
+      {
+        "center_fold@loom.center_fold": {}
+      },
+      {
+        "right_panel@loom.right_panel": {}
+      },
+      {
+        "toolbar_anchor@loom.toolbar_anchor": {}
+      }
+    ]
+  }
+}

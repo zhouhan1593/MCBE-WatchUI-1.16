@@ -1,0 +1,297 @@
+{
+  "namespace": "horse",
+  "watch_horse_item@common.container_item": {
+    "size": [
+      30,
+      30
+    ],
+    "$cell_image_size": [
+      30,
+      30
+    ],
+    "$item_renderer_panel_size": [
+      30,
+      30
+    ],
+    "$item_renderer_size": [
+      24,
+      24
+    ]
+  },
+  "equip_grid": {
+    "type": "grid",
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "collection_name": "horse_equip_items",
+    "grid_item_template": "horse.watch_horse_item",
+    "grid_dimension_binding": "#equip_grid_dimensions",
+    "$item_collection_name": "horse_equip_items",
+    "bindings": [
+      {
+        "binding_name": "#equip_grid_dimensions"
+      }
+    ]
+  },
+  "inv_grid": {
+    "type": "grid",
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "layer": 3,
+    "collection_name": "container_items",
+    "grid_item_template": "horse.watch_horse_item",
+    "grid_dimension_binding": "#inv_grid_dimensions",
+    "$item_collection_name": "container_items",
+    "bindings": [
+      {
+        "binding_name": "#inv_grid_dimensions"
+      }
+    ]
+  },
+  "inv_bg_panel": {
+    "type": "panel",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "size": [
+      150,
+      90
+    ],
+    "layer": 2,
+    "controls": [
+      {
+        "cell_image@common.cell_image": {}
+      }
+    ]
+  },
+  "equip_panel": {
+    "type": "panel",
+    "anchor_to": "top_left",
+    "anchor_from": "top_left",
+    "size": [
+      30,
+      60
+    ],
+    "controls": [
+      {
+        "equip_grid@horse.equip_grid": {}
+      },
+      {
+        "saddle@horse.saddle_image": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "size": [
+            24,
+            24
+          ],
+          "offset": [
+            3,
+            3
+          ],
+          "layer": 4,
+          "bindings": [
+            {
+              "binding_name": "#has_saddle_slot",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "armor_0@horse.armor_image": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "size": [
+            24,
+            24
+          ],
+          "offset": [
+            3,
+            3
+          ],
+          "layer": 4,
+          "bindings": [
+            {
+              "binding_name": "#has_only_armor_slot",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "carpet_0@horse.carpet_image": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "size": [
+            24,
+            24
+          ],
+          "offset": [
+            3,
+            3
+          ],
+          "layer": 4,
+          "bindings": [
+            {
+              "binding_name": "#has_only_carpet_slot",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "armor_1@horse.armor_image": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "size": [
+            24,
+            24
+          ],
+          "offset": [
+            3,
+            33
+          ],
+          "layer": 4,
+          "bindings": [
+            {
+              "binding_name": "#has_armor_and_saddle_slot",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "carpet_1@horse.carpet_image": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "size": [
+            24,
+            24
+          ],
+          "offset": [
+            3,
+            33
+          ],
+          "layer": 4,
+          "bindings": [
+            {
+              "binding_name": "#has_carpet_and_saddle_slot",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "horse_renderer": {
+    "size": [
+      90,
+      90
+    ]
+  },
+  "inv_panel": {
+    "type": "panel",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "size": [
+      150,
+      90
+    ],
+    "offset": [
+      128,
+      0
+    ],
+    "controls": [
+      {
+        "inv_bg_panel@horse.inv_bg_panel": {}
+      },
+      {
+        "inv_grid@horse.inv_grid": {}
+      }
+    ]
+  },
+  "watch_horse_top_row": {
+    "type": "panel",
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "size": [
+      278,
+      90
+    ],
+    "offset": [
+      0,
+      22
+    ],
+    "controls": [
+      {
+        "equipment@horse.equip_panel": {
+          "offset": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "renderer@horse.horse_renderer": {
+          "offset": [
+            34,
+            0
+          ]
+        }
+      },
+      {
+        "inv_panel@horse.inv_panel": {}
+      }
+    ]
+  },
+  "horse_panel": {
+    "type": "panel",
+    "controls": [
+      {
+        "container_gamepad_helpers@common.container_gamepad_helpers": {}
+      },
+      {
+        "flying_item_renderer@common.flying_item_renderer": {}
+      },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {}
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {}
+      },
+      {
+        "root_panel@common.root_panel": {
+          "layer": 1,
+          "size": [
+            "104%y",
+            "96%"
+          ],
+          "max_size": [
+            "96%",
+            "96%"
+          ],
+          "controls": [
+            {
+              "common_panel@common.common_panel": {
+                "$use_compact_close_button": true
+              }
+            },
+            {
+              "horse_section_label@horse.horse_label": {}
+            },
+            {
+              "watch_horse_top_row@horse.watch_horse_top_row": {}
+            },
+            {
+              "inventory_panel_bottom_half_with_label@common.watch_inventory_bottom_half_with_label": {}
+            },
+            {
+              "inventory_selected_icon_button@common.inventory_selected_icon_button": {}
+            },
+            {
+              "gamepad_cursor@common.gamepad_cursor_button": {}
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

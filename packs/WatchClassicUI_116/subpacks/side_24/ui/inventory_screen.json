@@ -40,6 +40,25 @@
     "$button_ref": "crafting.inventory_container_slot_button",
     "$background_images": "crafting.container_cell_images"
   },
+  "watch_grid_item_for_creative_hotbar@common.grid_item_for_hotbar": {
+    "size": [
+      24,
+      24
+    ],
+    "$cell_image_size": [
+      24,
+      24
+    ],
+    "$item_renderer_panel_size": [
+      24,
+      24
+    ],
+    "$item_renderer_size": [
+      20,
+      20
+    ],
+    "$button_ref": "crafting.creative_hotbar_container_slot_button"
+  },
   "watch_armor_item@common.container_item": {
     "size": [
       24,
@@ -101,6 +120,135 @@
     "$item_renderer_size": [
       18,
       18
+    ]
+  },
+  "creative_hotbar_panel@common.root_panel": {
+    "size": [
+      228,
+      34
+    ],
+    "controls": [
+      {
+        "creative_hotbar_background": {
+          "type": "image",
+          "texture": "textures/ui/dialog_background_opaque_overlap_bottom",
+          "size": [
+            228,
+            34
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "layer": 1,
+          "controls": [
+            {
+              "hotbar_grid": {
+                "type": "grid",
+                "size": [
+                  216,
+                  24
+                ],
+                "offset": [
+                  0,
+                  -6
+                ],
+                "anchor_from": "bottom_middle",
+                "anchor_to": "bottom_middle",
+                "grid_dimensions": [
+                  9,
+                  1
+                ],
+                "grid_item_template": "crafting.watch_grid_item_for_creative_hotbar",
+                "collection_name": "hotbar_items"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "recipe_book@crafting.crafting_root_panel": {
+    "layer": 2,
+    "controls": [
+      {
+        "bg@common.common_panel": {
+          "$show_close_button": false
+        }
+      },
+      {
+        "gamepad_helper_bumpers@crafting.gamepad_helper_bumpers": {
+          "size": [
+            "100%",
+            16
+          ],
+          "min_size": [
+            125,
+            16
+          ],
+          "max_size": [
+            146,
+            16
+          ],
+          "offset": [
+            0,
+            -5
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "bottom_left"
+        }
+      },
+      {
+        "tab_navigation_panel@crafting.tab_navigation_panel_layout": {
+          "size": [
+            "100%",
+            23
+          ],
+          "min_size": [
+            125,
+            23
+          ],
+          "max_size": [
+            146,
+            23
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "bottom_left",
+          "$is_search_right_most_tab": "#is_recipe_book_layout",
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_name": "#is_recipe_book_layout"
+            }
+          ]
+        }
+      },
+      {
+        "tab_content_panel@crafting.tab_content": {
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "layer": 2,
+          "$scrolling_pane_control": "crafting.recipe_book_scroll_panel"
+        }
+      },
+      {
+        "creative_hotbar_panel@crafting.creative_hotbar_panel": {
+          "layer": 3,
+          "offset": [
+            0,
+            -5
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "top_middle",
+          "bindings": [
+            {
+              "binding_type": "global",
+              "binding_name": "#is_creative_layout",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      }
     ]
   },
   "player_armor_panel": {
@@ -603,11 +751,11 @@
           "type": "panel",
           "size": [
             "96%",
-            "84%"
+            "100% - 58px"
           ],
           "offset": [
             0,
-            6
+            -3
           ],
           "controls": [
             {
@@ -661,10 +809,14 @@
                     }
                   },
                   {
-                    "survival_pad_left": {
+                    "survival_padding": {
                       "type": "panel",
                       "size": [
-                        "fill",
+                        "50% - 115px",
+                        "100%"
+                      ],
+                      "min_size": [
+                        0,
                         "100%"
                       ],
                       "bindings": [
@@ -695,22 +847,6 @@
                         {
                           "binding_type": "global",
                           "binding_name": "(not #is_creative_layout)",
-                          "binding_name_override": "#visible"
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "survival_pad_right": {
-                      "type": "panel",
-                      "size": [
-                        "fill",
-                        "100%"
-                      ],
-                      "bindings": [
-                        {
-                          "binding_type": "global",
-                          "binding_name": "#is_survival_layout",
                           "binding_name_override": "#visible"
                         }
                       ]
@@ -755,6 +891,36 @@
             }
           ]
         }
+      },
+      {
+        "flying_item_renderer@common.flying_item_renderer": {
+          "layer": 13
+        }
+      },
+      {
+        "game_tip@game_tip.game_tip_panel": {
+          "layer": 100,
+          "$offset|default": [
+            0,
+            110
+          ],
+          "variables": [
+            {
+              "requires": "$game_pad",
+              "$offset": [
+                0,
+                "38%"
+              ]
+            }
+          ],
+          "offset": "$offset"
+        }
+      },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {}
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {}
       }
     ]
   }

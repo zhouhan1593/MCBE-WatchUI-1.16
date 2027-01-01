@@ -1,0 +1,98 @@
+{
+  "namespace": "anvil",
+  "anvil_item_slot": {
+    "type": "panel",
+    "size": [
+      "20%",
+      "100%"
+    ],
+    "controls": [
+      {
+        "container_item@common.watch_container_item_pct": {
+          "size": [
+            "72%",
+            "100%x"
+          ],
+          "anchor_to": "center",
+          "anchor_from": "center"
+        }
+      }
+    ]
+  },
+  "recipe_grid": {
+    "size": [
+      "92%",
+      "90%"
+    ]
+  },
+  "top_half_panel": {
+    "size": [
+      "100% - 14px",
+      "48%"
+    ],
+    "offset": [
+      7,
+      7
+    ]
+  },
+  "anvil_panel": {
+    "type": "panel",
+    "controls": [
+      {
+        "container_gamepad_helpers@common.container_gamepad_helpers": {}
+      },
+      {
+        "flying_item_renderer@common.flying_item_renderer": {
+          "layer": 8
+        }
+      },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {}
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {}
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [
+            "104%y",
+            "96%"
+          ],
+          "max_size": [
+            "96%",
+            "96%"
+          ],
+          "layer": 1,
+          "controls": [
+            {
+              "common_panel@common.common_panel": {}
+            },
+            {
+              "anvil_screen_inventory": {
+                "type": "panel",
+                "layer": 2,
+                "controls": [
+                  {
+                    "top_half_panel@anvil.top_half_panel": {}
+                  },
+                  {
+                    "inventory_panel_bottom_half_with_label@common.watch_inventory_bottom_half_with_label": {}
+                  },
+                  {
+                    "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {}
+                  }
+                ]
+              }
+            },
+            {
+              "inventory_selected_icon_button@common.inventory_selected_icon_button": {}
+            },
+            {
+              "gamepad_cursor@common.gamepad_cursor_button": {}
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "namespace": "cartography",
+  "cartography_item_slot": {
+    "type": "panel",
+    "size": [
+      26,
+      26
+    ],
+    "$cell_image_size|default": [
+      26,
+      26
+    ],
+    "$item_renderer_panel_size|default": [
+      26,
+      26
+    ],
+    "$item_renderer_size|default": [
+      22,
+      22
+    ],
+    "controls": [
+      {
+        "container_item@common.container_item": {
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "$cell_image_size": "$cell_image_size",
+          "$item_renderer_panel_size": "$item_renderer_panel_size",
+          "$item_renderer_size": "$item_renderer_size",
+          "anchor_to": "center",
+          "anchor_from": "center"
+        }
+      }
+    ]
+  },
+  "map_image_panel": {
+    "size": [
+      72,
+      72
+    ]
+  },
+  "input_slots": {
+    "type": "stack_panel",
+    "size": [
+      26,
+      "default"
+    ],
+    "controls": [
+      {
+        "input_item_slot@cartography.cartography_item_slot": {
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "offset": [
+            0,
+            1
+          ],
+          "$item_collection_name": "cartography_input_items",
+          "$focus_id_binding_type": "none",
+          "$focus_id": "cartography_input",
+          "$focus_override_down_binding_type": "none",
+          "$focus_override_down": "cartography_additional",
+          "$focus_override_right_binding_type": "none",
+          "$focus_override_right": "cartography_result"
+        }
+      },
+      {
+        "plus_centerer": {
+          "type": "panel",
+          "size": [
+            "100%",
+            "100%c + 6px"
+          ],
+          "controls": [
+            {
+              "plus_sign_icon@cartography.plus_sign_icon": {}
+            }
+          ]
+        }
+      },
+      {
+        "additional_item_slot@cartography.cartography_item_slot": {
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            0,
+            -1
+          ],
+          "$item_collection_name": "cartography_additional_items",
+          "$focus_id_binding_type": "none",
+          "$focus_id": "cartography_additional",
+          "$focus_override_up_binding_type": "none",
+          "$focus_override_up": "cartography_input",
+          "$focus_override_right_binding_type": "none",
+          "$focus_override_right": "cartography_result"
+        }
+      }
+    ]
+  },
+  "main_panel": {
+    "type": "panel",
+    "size": [
+      "96%",
+      "100%cm"
+    ],
+    "controls": [
+      {
+        "input_slots@cartography.input_slots": {
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle"
+        }
+      },
+      {
+        "arrow_icon@cartography.arrow_icon": {
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "size": [
+            18,
+            14
+          ],
+          "offset": [
+            34,
+            0
+          ]
+        }
+      },
+      {
+        "map_image_panel@cartography.map_image_panel": {
+          "anchor_from": "center",
+          "anchor_to": "center"
+        }
+      },
+      {
+        "arrow_icon2@cartography.arrow_icon": {
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "size": [
+            18,
+            14
+          ],
+          "offset": [
+            -40,
+            0
+          ]
+        }
+      },
+      {
+        "result_item_slot@cartography.cartography_item_slot": {
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "$item_collection_name": "cartography_result_items",
+          "$button_ref": "cartography.cartography_output_slot_button",
+          "size": [
+            32,
+            32
+          ],
+          "$cell_image_size": [
+            32,
+            32
+          ],
+          "$item_renderer_panel_size": [
+            32,
+            32
+          ],
+          "$item_renderer_size": [
+            24,
+            24
+          ],
+          "$focus_id_binding_type": "none",
+          "$focus_id": "cartography_result",
+          "$focus_override_left_binding_type": "none",
+          "$focus_override_left": "cartography_additional"
+        }
+      }
+    ]
+  },
+  "top_half_panel": {
+    "type": "stack_panel",
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "size": [
+      "100% - 14px",
+      "53%"
+    ],
+    "controls": [
+      {
+        "padding1": {
+          "type": "panel",
+          "size": [
+            "100%",
+            6
+          ]
+        }
+      },
+      {
+        "title_panel": {
+          "type": "panel",
+          "size": [
+            "100%",
+            "100%c"
+          ],
+          "controls": [
+            {
+              "title_label@cartography.title_label": {}
+            }
+          ]
+        }
+      },
+      {
+        "padding2": {
+          "type": "panel",
+          "size": [
+            "100%",
+            3
+          ]
+        }
+      },
+      {
+        "text_box_panel@cartography.text_box_panel": {}
+      },
+      {
+        "padding3": {
+          "type": "panel",
+          "size": [
+            "100%",
+            4
+          ]
+        }
+      },
+      {
+        "main_panel_wrap": {
+          "type": "panel",
+          "size": [
+            "100%",
+            "fill"
+          ],
+          "controls": [
+            {
+              "main_panel@cartography.main_panel": {}
+            }
+          ]
+        }
+      },
+      {
+        "output_description_label@cartography.output_description_label": {}
+      }
+    ]
+  },
+  "cartography_panel": {
+    "type": "panel",
+    "controls": [
+      {
+        "container_gamepad_helpers@common.container_gamepad_helpers": {}
+      },
+      {
+        "flying_item_renderer@common.flying_item_renderer": {
+          "layer": 8
+        }
+      },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {}
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {}
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [
+            "92%y",
+            "96%"
+          ],
+          "max_size": [
+            "100% - 48px",
+            "96%"
+          ],
+          "layer": 1,
+          "$show_close_button": false,
+          "controls": [
+            {
+              "common_panel@common.common_panel": {}
+            },
+            {
+              "cartography_screen_inventory": {
+                "type": "panel",
+                "layer": 2,
+                "controls": [
+                  {
+                    "top_half_panel@cartography.top_half_panel": {}
+                  },
+                  {
+                    "inventory_panel_bottom_half_with_label@common.watch_inventory_bottom_half_with_label": {}
+                  },
+                  {
+                    "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {}
+                  }
+                ]
+              }
+            },
+            {
+              "inventory_selected_icon_button@common.inventory_selected_icon_button": {}
+            },
+            {
+              "gamepad_cursor@common.gamepad_cursor_button": {}
+            },
+            {
+              "tab_close_and_help_button@common_tabs.tab_close_and_help_button": {
+                "anchor_from": "top_right",
+                "anchor_to": "top_left",
+                "size": [
+                  26,
+                  "100%c + 7px"
+                ],
+                "offset": [
+                  -4,
+                  0
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "namespace": "redstone",
+  "watch_hopper_item@common.watch_container_item_pct": {
+    "size": [
+      "20%",
+      "100%"
+    ],
+    "$item_collection_name": "container_items"
+  },
+  "watch_dispenser_item@common.watch_container_item_pct": {
+    "size": [
+      "33.3333%",
+      "33.3333%"
+    ],
+    "$item_collection_name": "container_items"
+  },
+  "redstone_input_grid": {
+    "size": "$watch_redstone_grid_size",
+    "grid_item_template": "$watch_redstone_item_template"
+  },
+  "redstone_panel_top_half": {
+    "size": [
+      "100% - 14px",
+      "48%"
+    ],
+    "offset": [
+      0,
+      8
+    ],
+    "anchor_to": "top_middle",
+    "anchor_from": "top_middle"
+  },
+  "panel": {
+    "type": "panel",
+    "controls": [
+      {
+        "container_gamepad_helpers@common.container_gamepad_helpers": {}
+      },
+      {
+        "flying_item_renderer@common.flying_item_renderer": {
+          "layer": 11
+        }
+      },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {}
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {}
+      },
+      {
+        "root_panel@common.root_panel": {
+          "layer": 1,
+          "size": "$screen_dimensions",
+          "max_size": [
+            "96%",
+            "96%"
+          ],
+          "controls": [
+            {
+              "common_panel@common.common_panel": {}
+            },
+            {
+              "redstone_screen_inventory": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  {
+                    "red_panel@redstone.redstone_panel_top_half": {}
+                  },
+                  {
+                    "red_bottom_half@common.watch_inventory_bottom_half_with_label": {}
+                  },
+                  {
+                    "red_hold_icon@common.inventory_take_progress_icon_button": {}
+                  }
+                ]
+              }
+            },
+            {
+              "red_icon@common.inventory_selected_icon_button": {}
+            },
+            {
+              "gamepad_cursor@common.gamepad_cursor_button": {}
+            },
+            {
+              "$screen_label@$screen_label": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "hopper_screen@common.inventory_screen_common": {
+    "variables": [
+      {
+        "requires": "$desktop_screen",
+        "$screen_label": "redstone.hopper_label",
+        "$screen_dimensions": [
+          "116%y",
+          "96%"
+        ],
+        "$grid_dimensions": [
+          5,
+          1
+        ],
+        "$watch_redstone_grid_size": [
+          "60%",
+          "20%x"
+        ],
+        "$watch_redstone_item_template": "redstone.watch_hopper_item",
+        "$grid_offset": [
+          0,
+          2
+        ],
+        "$screen_content": "redstone.panel",
+        "$screen_bg_content": "common.screen_background"
+      },
+      {
+        "requires": "$pocket_screen",
+        "$screen_content": "pocket_containers.hopper_panel"
+      }
+    ]
+  },
+  "dispenser_screen@common.inventory_screen_common": {
+    "variables": [
+      {
+        "requires": "$desktop_screen",
+        "$screen_label": "redstone.dispenser_label",
+        "$screen_dimensions": [
+          "104%y",
+          "96%"
+        ],
+        "$grid_dimensions": [
+          3,
+          3
+        ],
+        "$watch_redstone_grid_size": [
+          "36%",
+          "100%x"
+        ],
+        "$watch_redstone_item_template": "redstone.watch_dispenser_item",
+        "$grid_offset": [
+          0,
+          4
+        ],
+        "$screen_content": "redstone.panel",
+        "$screen_bg_content": "common.screen_background"
+      },
+      {
+        "requires": "$pocket_screen",
+        "$screen_content": "pocket_containers.dispenser_panel"
+      }
+    ]
+  },
+  "dropper_screen@common.inventory_screen_common": {
+    "variables": [
+      {
+        "requires": "$desktop_screen",
+        "$screen_label": "redstone.dropper_label",
+        "$screen_dimensions": [
+          "104%y",
+          "96%"
+        ],
+        "$grid_dimensions": [
+          3,
+          3
+        ],
+        "$watch_redstone_grid_size": [
+          "36%",
+          "100%x"
+        ],
+        "$watch_redstone_item_template": "redstone.watch_dispenser_item",
+        "$grid_offset": [
+          0,
+          4
+        ],
+        "$screen_content": "redstone.panel",
+        "$screen_bg_content": "common.screen_background"
+      },
+      {
+        "requires": "$pocket_screen",
+        "$screen_content": "pocket_containers.dropper_panel"
+      }
+    ]
+  }
+}

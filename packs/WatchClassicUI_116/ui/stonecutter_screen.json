@@ -1,0 +1,160 @@
+{
+  "namespace": "stonecutter",
+  "item_panel": {
+    "$item_renderer_panel_size": [
+      22,
+      22
+    ],
+    "$item_renderer_size": [
+      18,
+      18
+    ]
+  },
+  "stone_button": {
+    "size": [
+      22,
+      22
+    ]
+  },
+  "stone_book_panel@common.root_panel": {
+    "size": [
+      "fill",
+      "100%"
+    ],
+    "controls": [
+      {
+        "bg@common.common_panel": {
+          "$show_close_button": false
+        }
+      },
+      {
+        "scroll_panel@stonecutter.scroll_panel": {}
+      }
+    ]
+  },
+  "input_item_slot@common.container_item": {
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "size": [
+      24,
+      24
+    ],
+    "$cell_image_size": [
+      24,
+      24
+    ],
+    "$item_renderer_panel_size": [
+      24,
+      24
+    ],
+    "$item_renderer_size": [
+      20,
+      20
+    ],
+    "$item_collection_name": "stonecutter_input_items"
+  },
+  "result_item_slot@common.container_item": {
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "$item_collection_name": "stonecutter_result_items",
+    "$button_ref": "stonecutter.result_slot_button",
+    "$cell_image_size": [
+      30,
+      30
+    ],
+    "$item_renderer_panel_size": [
+      30,
+      30
+    ],
+    "$item_renderer_size": [
+      22,
+      22
+    ],
+    "size": [
+      30,
+      30
+    ]
+  },
+  "top_half_panel": {
+    "size": [
+      "100% - 14px",
+      "42%"
+    ],
+    "offset": [
+      0,
+      16
+    ]
+  },
+  "right_panel@common.root_panel": {
+    "layer": 1,
+    "size": [
+      "64%",
+      "100%"
+    ],
+    "max_size": [
+      260,
+      "100%"
+    ],
+    "controls": [
+      {
+        "common_panel@common.common_panel": {
+          "$show_close_button": false
+        }
+      },
+      {
+        "stonecutter_screen_inventory": {
+          "type": "panel",
+          "layer": 2,
+          "controls": [
+            {
+              "stonecutter_label@stonecutter.stonecutter_label": {
+                "offset": [
+                  0,
+                  5
+                ]
+              }
+            },
+            {
+              "top_half_panel@stonecutter.top_half_panel": {}
+            },
+            {
+              "inventory_panel_bottom_half_with_label@common.watch_inventory_bottom_half_with_label": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "center_fold@common.root_panel": {
+    "size": [
+      4,
+      "100%"
+    ]
+  },
+  "screen_stack_panel": {
+    "type": "stack_panel",
+    "orientation": "horizontal",
+    "size": [
+      "96%",
+      "100% - 34px"
+    ],
+    "offset": [
+      0,
+      8
+    ],
+    "controls": [
+      {
+        "stone_book_panel@stonecutter.stone_book_panel": {}
+      },
+      {
+        "center_fold@stonecutter.center_fold": {}
+      },
+      {
+        "right_panel@stonecutter.right_panel": {}
+      },
+      {
+        "toolbar_anchor@stonecutter.toolbar_anchor": {}
+      }
+    ]
+  }
+}

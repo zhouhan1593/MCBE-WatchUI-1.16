@@ -1,0 +1,300 @@
+{
+  "namespace": "brewing_stand",
+  "bottle_empty_image": {
+    "size": [
+      "80%",
+      "80%"
+    ]
+  },
+  "fuel_empty_image": {
+    "size": [
+      "80%",
+      "80%"
+    ]
+  },
+  "brewing_pipes": {
+    "offset": [
+      0,
+      "4%"
+    ],
+    "size": [
+      "20%",
+      "86.67%x"
+    ]
+  },
+  "brewing_fuel_pipes": {
+    "offset": [
+      "-27%",
+      "-8%"
+    ],
+    "size": [
+      "18%",
+      "73.33%x"
+    ]
+  },
+  "bubbles_empty_image": {
+    "offset": [
+      "-15%",
+      "-18%"
+    ],
+    "size": [
+      "8%",
+      "250%x"
+    ]
+  },
+  "bubbles_full_image": {
+    "offset": [
+      "-15%",
+      "-18%"
+    ],
+    "size": [
+      "8%",
+      "250%x"
+    ]
+  },
+  "brewing_arrow_empty_image": {
+    "offset": [
+      "12%",
+      "-18%"
+    ],
+    "size": [
+      "6%",
+      "311%x"
+    ]
+  },
+  "brewing_arrow_full_image": {
+    "offset": [
+      "12%",
+      "-18%"
+    ],
+    "size": [
+      "6%",
+      "311%x"
+    ]
+  },
+  "brewing_fuel_bar_empty_image": {
+    "offset": [
+      "-15%",
+      "4%"
+    ],
+    "size": [
+      "16%",
+      "25%x"
+    ]
+  },
+  "brewing_fuel_bar_full_image": {
+    "offset": [
+      "-15%",
+      "4%"
+    ],
+    "size": [
+      "14.6%",
+      "18%x"
+    ]
+  },
+  "brewingstand_output_item@common.watch_container_item_pct": {
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "$cell_overlay_ref": "brewing_stand.bottle_empty_image",
+    "$item_collection_name": "brewing_result_items"
+  },
+  "brewing_output_slots": {
+    "type": "grid",
+    "size": [
+      "42%",
+      "33.3333%x"
+    ],
+    "offset": [
+      0,
+      "28%"
+    ],
+    "grid_dimensions": [
+      3,
+      1
+    ],
+    "collection_name": "brewing_result_items",
+    "controls": [
+      {
+        "left_offset": {
+          "type": "panel",
+          "size": [
+            "33.3333%",
+            "100%"
+          ],
+          "grid_position": [
+            0,
+            0
+          ],
+          "controls": [
+            {
+              "output_grid_item1@brewing_stand.brewingstand_output_item": {
+                "offset": [
+                  "-10%",
+                  "-18%"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "output_grid_item2@brewing_stand.brewingstand_output_item": {
+          "size": [
+            "33.3333%",
+            "100%"
+          ],
+          "grid_position": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "right_offset": {
+          "type": "panel",
+          "size": [
+            "33.3333%",
+            "100%"
+          ],
+          "grid_position": [
+            2,
+            0
+          ],
+          "controls": [
+            {
+              "output_grid_item3@brewing_stand.brewingstand_output_item": {
+                "offset": [
+                  "10%",
+                  "-18%"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "brewing_input_slot": {
+    "type": "panel",
+    "size": [
+      "13%",
+      "100%x"
+    ],
+    "offset": [
+      0,
+      "-24%"
+    ],
+    "controls": [
+      {
+        "input_grid_item@common.watch_container_item_pct": {
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "$item_collection_name": "brewing_input_item"
+        }
+      }
+    ]
+  },
+  "brewing_fuel_slot": {
+    "type": "panel",
+    "size": [
+      "13%",
+      "100%x"
+    ],
+    "offset": [
+      "-39%",
+      "-24%"
+    ],
+    "controls": [
+      {
+        "fuel_grid_item@common.watch_container_item_pct": {
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "$cell_overlay_ref": "brewing_stand.fuel_empty_image",
+          "$item_collection_name": "brewing_fuel_item"
+        }
+      }
+    ]
+  },
+  "brewing_stand_pictogram": {
+    "size": [
+      "100%",
+      "88%"
+    ]
+  },
+  "brewing_panel_top_half": {
+    "size": [
+      "100% - 14px",
+      "48%"
+    ],
+    "offset": [
+      0,
+      6
+    ]
+  },
+  "brewing_stand_panel": {
+    "type": "panel",
+    "controls": [
+      {
+        "container_gamepad_helpers@common.container_gamepad_helpers": {}
+      },
+      {
+        "flying_item_renderer@common.flying_item_renderer": {
+          "layer": 11
+        }
+      },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {}
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {}
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [
+            "104%y",
+            "96%"
+          ],
+          "max_size": [
+            "96%",
+            "96%"
+          ],
+          "layer": 1,
+          "controls": [
+            {
+              "common_panel@common.common_panel": {}
+            },
+            {
+              "furnace_screen_inventory": {
+                "type": "panel",
+                "layer": 5,
+                "controls": [
+                  {
+                    "brewing_panel_top_half@brewing_stand.brewing_panel_top_half": {}
+                  },
+                  {
+                    "inventory_panel_bottom_half_with_label@common.watch_inventory_bottom_half_with_label": {}
+                  },
+                  {
+                    "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {}
+                  }
+                ]
+              }
+            },
+            {
+              "inventory_selected_icon_button@common.inventory_selected_icon_button": {}
+            },
+            {
+              "gamepad_cursor@common.gamepad_cursor_button": {}
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "namespace": "grindstone",
+  "grindstone_item_slot": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%x"
+    ],
+    "controls": [
+      {
+        "container_item@common.watch_container_item_pct": {
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "anchor_to": "center",
+          "anchor_from": "center"
+        }
+      }
+    ]
+  },
+  "grindstone_middle_panel": {
+    "type": "panel",
+    "size": [
+      "22%",
+      "92%"
+    ],
+    "controls": [
+      {
+        "input_item_slot@grindstone.grindstone_item_slot": {
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "offset": [
+            0,
+            2
+          ],
+          "$item_collection_name": "grindstone_input_items",
+          "$focus_id_binding_type": "none",
+          "$focus_id": "grindstone_input"
+        }
+      },
+      {
+        "additional_item_slot@grindstone.grindstone_item_slot": {
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            0,
+            -2
+          ],
+          "$item_collection_name": "grindstone_additional_items",
+          "$focus_id_binding_type": "none",
+          "$focus_id": "grindstone_additional"
+        }
+      }
+    ]
+  },
+  "grindstone_slots_panel": {
+    "type": "panel",
+    "size": [
+      "60%",
+      "76%"
+    ],
+    "controls": [
+      {
+        "grindstone_middle_panel@grindstone.grindstone_middle_panel": {
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle"
+        }
+      },
+      {
+        "yields": {
+          "type": "panel",
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": [
+            22,
+            15
+          ],
+          "controls": [
+            {
+              "arrow_icon@grindstone.arrow_icon": {}
+            },
+            {
+              "cross_out_icon@grindstone.cross_out_icon": {
+                "layer": 1
+              }
+            }
+          ]
+        }
+      },
+      {
+        "result_holder": {
+          "type": "panel",
+          "size": [
+            "22%",
+            "100%"
+          ],
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "controls": [
+            {
+              "result_item_slot@grindstone.grindstone_item_slot": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "$item_collection_name": "grindstone_result_items",
+                "$button_ref": "grindstone.grindstone_output_slot_button",
+                "$focus_id_binding_type": "none",
+                "$focus_id": "grindstone_result"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "top_half_panel": {
+    "size": [
+      "100% - 14px",
+      "48%"
+    ],
+    "offset": [
+      7,
+      6
+    ]
+  },
+  "grindstone_panel": {
+    "type": "panel",
+    "controls": [
+      {
+        "container_gamepad_helpers@common.container_gamepad_helpers": {}
+      },
+      {
+        "flying_item_renderer@common.flying_item_renderer": {
+          "layer": 8
+        }
+      },
+      {
+        "selected_item_details_factory@common.selected_item_details_factory": {}
+      },
+      {
+        "item_lock_notification_factory@common.item_lock_notification_factory": {}
+      },
+      {
+        "root_panel@common.root_panel": {
+          "size": [
+            "104%y",
+            "96%"
+          ],
+          "max_size": [
+            "96%",
+            "96%"
+          ],
+          "layer": 1,
+          "controls": [
+            {
+              "common_panel@common.common_panel": {}
+            },
+            {
+              "grindstone_screen_inventory": {
+                "type": "panel",
+                "layer": 2,
+                "controls": [
+                  {
+                    "top_half_panel@grindstone.top_half_panel": {}
+                  },
+                  {
+                    "inventory_panel_bottom_half_with_label@common.watch_inventory_bottom_half_with_label": {}
+                  },
+                  {
+                    "inventory_take_progress_icon_button@common.inventory_take_progress_icon_button": {}
+                  }
+                ]
+              }
+            },
+            {
+              "inventory_selected_icon_button@common.inventory_selected_icon_button": {}
+            },
+            {
+              "gamepad_cursor@common.gamepad_cursor_button": {}
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "namespace": "trade2",
+  "left_panel@common.root_panel": {
+    "size": [
+      "fill",
+      "100%"
+    ],
+    "controls": [
+      {
+        "bg@common.common_panel": {
+          "$show_close_button": false
+        }
+      },
+      {
+        "trade_scroll_panel@trade2.trade_scroll_panel": {}
+      }
+    ]
+  },
+  "exp_progress_bar": {
+    "size": [
+      "100% - 20px",
+      5
+    ]
+  },
+  "top_half_panel": {
+    "size": [
+      "100% - 14px",
+      "42%"
+    ],
+    "offset": [
+      0,
+      22
+    ]
+  },
+  "right_panel@common.root_panel": {
+    "layer": 1,
+    "size": [
+      "60%",
+      "100%"
+    ],
+    "min_size": [
+      176,
+      "100%"
+    ],
+    "max_size": [
+      260,
+      "100%"
+    ],
+    "controls": [
+      {
+        "common_panel@common.common_panel": {
+          "$show_close_button": false
+        }
+      },
+      {
+        "trade_screen_inventory": {
+          "type": "panel",
+          "layer": 2,
+          "controls": [
+            {
+              "villager_name_label@trade2.villager_name_label": {}
+            },
+            {
+              "exp_progress_bar@trade2.exp_progress_bar": {}
+            },
+            {
+              "top_half_panel@trade2.top_half_panel": {}
+            },
+            {
+              "inventory_panel_bottom_half_with_label@common.watch_inventory_bottom_half_with_label": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "center_fold@common.root_panel": {
+    "size": [
+      4,
+      "100%"
+    ]
+  },
+  "screen_stack_panel": {
+    "type": "stack_panel",
+    "orientation": "horizontal",
+    "size": [
+      "96%",
+      "100% - 34px"
+    ],
+    "offset": [
+      0,
+      8
+    ],
+    "controls": [
+      {
+        "left_panel@trade2.left_panel": {}
+      },
+      {
+        "center_fold@trade2.center_fold": {}
+      },
+      {
+        "right_panel@trade2.right_panel": {}
+      },
+      {
+        "toolbar_anchor@trade2.toolbar_anchor": {}
+      }
+    ]
+  }
+}
