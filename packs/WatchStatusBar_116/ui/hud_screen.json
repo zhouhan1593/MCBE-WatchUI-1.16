@@ -1,0 +1,453 @@
+{
+  "namespace": "hud",
+  "watch_status_bar_slot": {
+    "type": "panel",
+    "size": [
+      "100%",
+      1
+    ],
+    "controls": [
+      {
+        "pocket_bottom_status_bar": {
+          "type": "panel",
+          "size": [
+            180,
+            1
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "controls": [
+            {
+              "pocket_heart_no_armor": {
+                "type": "panel",
+                "size": [
+                  1,
+                  1
+                ],
+                "offset": [
+                  -1,
+                  -10
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "controls": [
+                  {
+                    "heart_rend@heart_renderer": {}
+                  }
+                ],
+                "bindings": [
+                  {
+                    "binding_name": "(not #is_armor_visible)",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "pocket_heart_with_armor": {
+                "type": "panel",
+                "size": [
+                  1,
+                  1
+                ],
+                "offset": [
+                  -1,
+                  -20
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "controls": [
+                  {
+                    "heart_rend@heart_renderer": {}
+                  }
+                ],
+                "bindings": [
+                  {
+                    "binding_name": "#is_armor_visible",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "armor_rend@armor_renderer": {
+                "offset": [
+                  -1,
+                  -20
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left"
+              }
+            },
+            {
+              "hunger_rend@hunger_renderer": {
+                "offset": [
+                  180,
+                  -10
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left"
+              }
+            },
+            {
+              "horse_heart_rend_0@horse_heart_renderer": {
+                "offset": [
+                  180,
+                  -26
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "bindings": [
+                  {
+                    "binding_name": "#is_creative_mode",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "horse_heart_rend_1@horse_heart_renderer": {
+                "offset": [
+                  180,
+                  -20
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "bindings": [
+                  {
+                    "binding_name": "#is_not_creative_mode",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "bubbles_rend_0@bubbles_renderer": {
+                "offset": [
+                  180,
+                  -20
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "bindings": [
+                  {
+                    "binding_name": "#is_not_riding",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "bubbles_rend_1@bubbles_renderer": {
+                "offset": [
+                  180,
+                  -40
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "bindings": [
+                  {
+                    "binding_name": "#is_riding",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "horse_jump_rend@horse_jump_renderer": {
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            0,
+            2
+          ],
+          "layer": 7,
+          "bindings": [
+            {
+              "binding_name": "#is_riding",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#hud_visible_not_centered",
+        "binding_name_override": "#visible",
+        "binding_type": "global"
+      }
+    ]
+  },
+  "watch_vanilla_pocket_bottom_status": {
+    "type": "panel",
+    "size": [
+      180,
+      50
+    ],
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "offset": [
+      0,
+      -28
+    ],
+    "controls": [
+      {
+        "vanilla_status_bar": {
+          "type": "panel",
+          "size": [
+            180,
+            1
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "controls": [
+            {
+              "pocket_heart_no_armor": {
+                "type": "panel",
+                "size": [
+                  1,
+                  1
+                ],
+                "offset": [
+                  -1,
+                  -10
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "controls": [
+                  {
+                    "heart_rend@heart_renderer": {}
+                  }
+                ],
+                "bindings": [
+                  {
+                    "binding_name": "(not #is_armor_visible)",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "pocket_heart_with_armor": {
+                "type": "panel",
+                "size": [
+                  1,
+                  1
+                ],
+                "offset": [
+                  -1,
+                  -20
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "controls": [
+                  {
+                    "heart_rend@heart_renderer": {}
+                  }
+                ],
+                "bindings": [
+                  {
+                    "binding_name": "#is_armor_visible",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "armor_rend@armor_renderer": {
+                "offset": [
+                  -1,
+                  -20
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left"
+              }
+            },
+            {
+              "hunger_rend@hunger_renderer": {
+                "offset": [
+                  180,
+                  -10
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left"
+              }
+            },
+            {
+              "horse_heart_rend_0@horse_heart_renderer": {
+                "offset": [
+                  180,
+                  -26
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "bindings": [
+                  {
+                    "binding_name": "#is_creative_mode",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "horse_heart_rend_1@horse_heart_renderer": {
+                "offset": [
+                  180,
+                  -20
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "bindings": [
+                  {
+                    "binding_name": "#is_not_creative_mode",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "bubbles_rend_0@bubbles_renderer": {
+                "offset": [
+                  180,
+                  -20
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "bindings": [
+                  {
+                    "binding_name": "#is_not_riding",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "bubbles_rend_1@bubbles_renderer": {
+                "offset": [
+                  180,
+                  -40
+                ],
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "bindings": [
+                  {
+                    "binding_name": "#is_riding",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "horse_jump_rend@horse_jump_renderer": {
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            0,
+            0
+          ],
+          "layer": 7,
+          "bindings": [
+            {
+              "binding_name": "#is_riding",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "not_centered_gui_elements": {
+    "$watch_hotbar_active|default": false,
+    "type": "panel",
+    "controls": [
+      {
+        "hud_player_rend_pocket@hud_player_renderer": {
+          "offset": [
+            40,
+            40
+          ],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left"
+        }
+      },
+      {
+        "vanilla_pocket_bottom_status@hud.watch_vanilla_pocket_bottom_status": {
+          "ignored": "$watch_hotbar_active"
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#hud_visible_not_centered",
+        "binding_name_override": "#visible",
+        "binding_type": "global"
+      }
+    ]
+  },
+  "survival_item_name_text@hud.item_name_text": {
+    "$watch_hotbar_active|default": false,
+    "$offset|default": [
+      0,
+      -40
+    ],
+    "variables": [
+      {
+        "requires": "$watch_hotbar_active",
+        "$offset": [
+          0,
+          -26
+        ]
+      }
+    ],
+    "offset": "$offset"
+  },
+  "survival_above_interact_button_item_text@hud.item_name_text": {
+    "$watch_hotbar_active|default": false,
+    "$offset|default": [
+      0,
+      -50
+    ],
+    "variables": [
+      {
+        "requires": "$watch_hotbar_active",
+        "$offset": [
+          0,
+          -36
+        ]
+      }
+    ],
+    "offset": "$offset"
+  },
+  "hud_tip_text@hud.item_name_text": {
+    "$watch_hotbar_active|default": false,
+    "$watch_hotbar_is_5slot|default": false,
+    "$offset|default": [
+      0,
+      -64
+    ],
+    "variables": [
+      {
+        "requires": "($watch_hotbar_active and not $watch_hotbar_is_5slot)",
+        "$offset": [
+          0,
+          -100
+        ]
+      },
+      {
+        "requires": "($watch_hotbar_active and $watch_hotbar_is_5slot)",
+        "$offset": [
+          0,
+          -76
+        ]
+      }
+    ],
+    "offset": "$offset"
+  }
+}

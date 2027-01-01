@@ -1,0 +1,14 @@
+{
+  "namespace": "hud",
+  "root_panel": {
+    "$watch_hotbar_offset_active": true,
+    "$watch_5slot_shift": [
+      "33.3333%",
+      0
+    ],
+    "$watch_5x2_shift": [
+      "40%",
+      0
+    ]
+  }
+}

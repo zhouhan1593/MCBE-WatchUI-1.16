@@ -1,0 +1,42 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "WatchClassicUI 1.16 (经典UI放大)",
+    "description": "放大经典UI背包/工作台单格并拉满配方书高度，点齿轮切换：方案1(单格24) / 方案2(单格28)。与快捷栏包、状态条包顺序无关，零冲突。",
+    "uuid": "e6df6a7e-4fcd-4852-9990-f8929884f34c",
+    "version": [
+      2,
+      0,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      16,
+      200
+    ]
+  },
+  "modules": [
+    {
+      "description": "WatchClassicUI Enlargement Resources",
+      "type": "resources",
+      "uuid": "95984f77-64b5-47ca-83e6-c641c95f7c0a",
+      "version": [
+        2,
+        0,
+        1
+      ]
+    }
+  ],
+  "subpacks": [
+    {
+      "folder_name": "side_28",
+      "name": "方案2: 横排大格全屏 (单格28)",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "side_24",
+      "name": "方案1: 横排均衡全屏 (单格24)",
+      "memory_tier": 1
+    }
+  ]
+}

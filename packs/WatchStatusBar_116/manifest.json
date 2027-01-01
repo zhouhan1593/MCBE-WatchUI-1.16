@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "WatchStatusBar 1.16 (底部状态条)",
+    "description": "将携带版血量/饥饿/护甲/氧气泡移至快捷栏上方，自动检测原版/单排5格/双排5x2快捷栏及「快捷栏右移」状态并同步对齐。【重要】请将本包放在「WatchHotbar 1.16 (快捷栏)」的【上方】！",
+    "uuid": "a04f531a-0d4d-41b6-bc3a-f0fad625bde2",
+    "version": [
+      1,
+      1,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      16,
+      200
+    ]
+  },
+  "modules": [
+    {
+      "description": "WatchStatusBar Auto-Adaptive Status Bar Resources",
+      "type": "resources",
+      "uuid": "d007be73-6ca7-424d-803f-ed75c616c62c",
+      "version": [
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

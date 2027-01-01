@@ -1,0 +1,42 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "WatchHotbar 1.16 (快捷栏)",
+    "description": "多屏自适应手表快捷栏，点齿轮切换：单排5格 / 双排5x2。两种模式均支持搭配「底部状态条包」与「快捷栏右移包」（请将那两个包放在本包【上方】）。",
+    "uuid": "71ac01bf-d779-4c9b-bbae-b5e6efeb37e3",
+    "version": [
+      2,
+      2,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      16,
+      200
+    ]
+  },
+  "modules": [
+    {
+      "description": "WatchHotbar Adaptive Hotbar Resources",
+      "type": "resources",
+      "uuid": "6a82d188-843b-47b5-beba-2f4081ef36b2",
+      "version": [
+        2,
+        2,
+        0
+      ]
+    }
+  ],
+  "subpacks": [
+    {
+      "folder_name": "single_5slot",
+      "name": "单排 5 格快捷栏 (5格 + ...)",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "double_5x2",
+      "name": "双层 5x2 快捷栏 (9格 + ...)",
+      "memory_tier": 1
+    }
+  ]
+}

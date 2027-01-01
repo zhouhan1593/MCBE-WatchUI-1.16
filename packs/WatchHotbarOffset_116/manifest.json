@@ -1,0 +1,52 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "WatchHotbarOffset 1.16 (快捷栏右移)",
+    "description": "专为 320x320 等小屏手表制作：单排5格与双层5x2模式均支持，将快捷栏、经验条和状态条按真实单格宽同步右移 0.5/1/1.5/2 格避开左下方向键。请放在快捷栏包【上方】。",
+    "uuid": "5e5cc3d5-04cf-4df3-ac26-ebf00884464a",
+    "version": [
+      1,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      16,
+      200
+    ]
+  },
+  "modules": [
+    {
+      "description": "WatchHotbarOffset 5-Slot Shift Resources",
+      "type": "resources",
+      "uuid": "e5fa124e-e199-4141-9e60-5e457efd3a41",
+      "version": [
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "subpacks": [
+    {
+      "folder_name": "shift_0_5",
+      "name": "右移 0.5 格 (+0.5 槽位)",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "shift_1_0",
+      "name": "右移 1.0 格 (+1 槽位)",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "shift_1_5",
+      "name": "右移 1.5 格 (+1.5 槽位)",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "shift_2_0",
+      "name": "右移 2.0 格 (+2 槽位)",
+      "memory_tier": 1
+    }
+  ]
+}

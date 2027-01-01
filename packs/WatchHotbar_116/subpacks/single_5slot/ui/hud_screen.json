@@ -1,0 +1,690 @@
+{
+  "namespace": "hud",
+  "root_panel": {
+    "$watch_hotbar_active": true,
+    "$watch_hotbar_is_5slot": true
+  },
+  "watch_status_bar_slot": {
+    "type": "panel",
+    "size": [
+      "100%",
+      0
+    ]
+  },
+  "hotbar_slot_selected_image": {
+    "size": [
+      "100% + 4px",
+      "100% + 4px"
+    ]
+  },
+  "cooldown_renderer": {
+    "size": [
+      "100%",
+      "100%"
+    ]
+  },
+  "elipses_image": {
+    "size": [
+      "64%",
+      "28.57%x"
+    ]
+  },
+  "watch_hotbar_slot": {
+    "type": "panel",
+    "layer": 1,
+    "size": [
+      "20%",
+      "100%"
+    ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "$hotbar_collection_name|default": "hotbar_items",
+    "$slot_bg_texture|default": "textures/ui/hotbar_4",
+    "$stack_count_required|default": true,
+    "$durability_bar_required|default": true,
+    "controls": [
+      {
+        "watch_slot_bg": {
+          "type": "image",
+          "texture": "$slot_bg_texture",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "layer": 1,
+          "alpha": 0.65
+        }
+      },
+      {
+        "hotbar_slot_selected_image@hud.hotbar_slot_selected_image": {}
+      },
+      {
+        "hotbar_parent": {
+          "type": "panel",
+          "size": [
+            "78%",
+            "78%"
+          ],
+          "controls": [
+            {
+              "item_icon@hud.hotbar_hud_item_icon": {
+                "layer": 3,
+                "size": [
+                  "90%",
+                  "90%"
+                ]
+              }
+            },
+            {
+              "item_count@common.stack_count_label": {
+                "layer": 4,
+                "$item_collection_name": "$hotbar_collection_name",
+                "$stack_count_collection_name": "$hotbar_collection_name",
+                "bindings": [
+                  {
+                    "binding_name": "#inventory_stack_count",
+                    "binding_type": "collection",
+                    "binding_collection_name": "$stack_count_collection_name"
+                  },
+                  {
+                    "binding_name": "#stack_count_visible",
+                    "binding_name_override": "#visible",
+                    "binding_type": "collection",
+                    "binding_collection_name": "$stack_count_collection_name"
+                  }
+                ]
+              }
+            },
+            {
+              "item_dura@hud.item_durability": {
+                "layer": 5,
+                "$durability_bar_size": [
+                  "72%",
+                  2
+                ],
+                "$durability_bar_offset": [
+                  0,
+                  "32%"
+                ]
+              }
+            },
+            {
+              "container_item_lock_overlay@hud.container_item_lock_overlay": {
+                "layer": 6,
+                "size": [
+                  "90%",
+                  "90%"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "cooldown_renderer@hud.cooldown_renderer": {
+          "layer": 10
+        }
+      },
+      {
+        "hotbar_slot_button@hud.gui_hotbar_slot_button_prototype": {}
+      }
+    ]
+  },
+  "watch_hotbar_grid": {
+    "type": "grid",
+    "size": [
+      "83.3333%",
+      "100%"
+    ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "grid_dimensions": [
+      5,
+      1
+    ],
+    "collection_name": "hotbar_items",
+    "$hotbar_collection_name": "hotbar_items",
+    "controls": [
+      {
+        "slot_0@hud.watch_hotbar_slot": {
+          "grid_position": [
+            0,
+            0
+          ],
+          "$slot_bg_texture": "textures/ui/hotbar_0"
+        }
+      },
+      {
+        "slot_1@hud.watch_hotbar_slot": {
+          "grid_position": [
+            1,
+            0
+          ],
+          "$slot_bg_texture": "textures/ui/hotbar_4"
+        }
+      },
+      {
+        "slot_2@hud.watch_hotbar_slot": {
+          "grid_position": [
+            2,
+            0
+          ],
+          "$slot_bg_texture": "textures/ui/hotbar_4"
+        }
+      },
+      {
+        "slot_3@hud.watch_hotbar_slot": {
+          "grid_position": [
+            3,
+            0
+          ],
+          "$slot_bg_texture": "textures/ui/hotbar_4"
+        }
+      },
+      {
+        "slot_4@hud.watch_hotbar_slot": {
+          "grid_position": [
+            4,
+            0
+          ],
+          "$slot_bg_texture": "textures/ui/hotbar_4"
+        }
+      }
+    ]
+  },
+  "watch_elipses_slot": {
+    "type": "panel",
+    "size": [
+      "16.6667%",
+      "100%"
+    ],
+    "anchor_from": "bottom_right",
+    "anchor_to": "bottom_right",
+    "layer": 2,
+    "controls": [
+      {
+        "slot_bg": {
+          "type": "image",
+          "texture": "textures/ui/hotbar_8",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "layer": 1,
+          "alpha": 0.65
+        }
+      },
+      {
+        "elipses_btn@hud.hotbar_elipses_button": {
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "layer": 3
+        }
+      }
+    ]
+  },
+  "watch_hotbar_touch_blocker": {
+    "type": "input_panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "layer": 0,
+    "prevent_touch_input": true,
+    "consume_hover_events": true,
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "button.watch_hotbar_absorb",
+        "mapping_type": "pressed",
+        "consume_event": true,
+        "button_up_right_of_first_refusal": true
+      }
+    ]
+  },
+  "hotbar_panel": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "controls": [
+      {
+        "watch_hotbar_touch_blocker@hud.watch_hotbar_touch_blocker": {}
+      },
+      {
+        "watch_hotbar_grid@hud.watch_hotbar_grid": {
+          "layer": 1
+        }
+      },
+      {
+        "watch_elipses_slot@hud.watch_elipses_slot": {}
+      }
+    ]
+  },
+  "hotbar_chooser": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "16.6667%x"
+    ],
+    "$ignore_desktop": true,
+    "$ignore_pocket": false,
+    "variables": [
+      {
+        "requires": "($desktop_screen and not $education_edition)",
+        "$ignore_desktop": false,
+        "$ignore_pocket": true
+      }
+    ],
+    "controls": [
+      {
+        "desktop_hotbar@hotbar_panel": {
+          "ignored": "$ignore_desktop",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "pocket_hotbar@hotbar_panel": {
+          "ignored": "$ignore_pocket",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "offset": [
+            0,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  "exp_progress_bar_and_hotbar": {
+    "type": "panel",
+    "size": [
+      "78%",
+      "100%c"
+    ],
+    "min_size": [
+      132,
+      0
+    ],
+    "max_size": [
+      180,
+      200
+    ],
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "offset": [
+      0,
+      0
+    ],
+    "$watch_5slot_shift|default": [
+      0,
+      0
+    ],
+    "controls": [
+      {
+        "watch_exp_inner_stack": {
+          "type": "stack_panel",
+          "orientation": "vertical",
+          "size": [
+            "100%",
+            "100%c"
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": "$watch_5slot_shift",
+          "controls": [
+            {
+              "item_text_holder": {
+                "type": "panel",
+                "size": [
+                  "100%",
+                  1
+                ],
+                "controls": [
+                  {
+                    "item_text_factory": {
+                      "size": [
+                        100,
+                        10
+                      ],
+                      "anchor_from": "bottom_middle",
+                      "anchor_to": "bottom_middle",
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "type": "factory",
+                      "control_ids": {
+                        "survival_item_text": "@hud.survival_item_name_text",
+                        "survival_item_text_above_interact_button": "@hud.survival_above_interact_button_item_text",
+                        "survival_jukebox_text": "@hud.survival_jukebox_popup_text",
+                        "survival_jukebox_text_above_interact_button": "@hud.survival_jukebox_above_interact_button_popup_text",
+                        "creative_item_text": "@hud.creative_item_name_text",
+                        "create_item_text_above_interact_button": "@hud.creative_above_interact_button_item_text",
+                        "creative_jukebox_text": "@hud.creative_jukebox_popup_text",
+                        "creative_jukebox_text_above_interact_button": "@hud.creative_jukebox_above_interact_button_popup_text"
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "classic_status_holder": {
+                "type": "panel",
+                "size": [
+                  "100%",
+                  1
+                ],
+                "controls": [
+                  {
+                    "classic_status_bar": {
+                      "type": "panel",
+                      "size": [
+                        180,
+                        1
+                      ],
+                      "anchor_from": "bottom_middle",
+                      "anchor_to": "bottom_middle",
+                      "controls": [
+                        {
+                          "heart_rend@heart_renderer": {
+                            "offset": [
+                              -1,
+                              -10
+                            ],
+                            "anchor_from": "bottom_left",
+                            "anchor_to": "bottom_left"
+                          }
+                        },
+                        {
+                          "horse_heart_rend_0@horse_heart_renderer": {
+                            "offset": [
+                              180,
+                              -26
+                            ],
+                            "anchor_from": "bottom_left",
+                            "anchor_to": "bottom_left",
+                            "bindings": [
+                              {
+                                "binding_name": "#is_creative_mode",
+                                "binding_name_override": "#visible"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "horse_heart_rend_1@horse_heart_renderer": {
+                            "offset": [
+                              180,
+                              -20
+                            ],
+                            "anchor_from": "bottom_left",
+                            "anchor_to": "bottom_left",
+                            "bindings": [
+                              {
+                                "binding_name": "#is_not_creative_mode",
+                                "binding_name_override": "#visible"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "armor_rend@armor_renderer": {
+                            "offset": [
+                              -1,
+                              -10
+                            ],
+                            "anchor_from": "bottom_left",
+                            "anchor_to": "bottom_left"
+                          }
+                        },
+                        {
+                          "hunger_rend@hunger_renderer": {
+                            "offset": [
+                              180,
+                              -10
+                            ],
+                            "anchor_from": "bottom_left",
+                            "anchor_to": "bottom_left"
+                          }
+                        },
+                        {
+                          "bubbles_rend_0@bubbles_renderer": {
+                            "offset": [
+                              180,
+                              -20
+                            ],
+                            "anchor_from": "bottom_left",
+                            "anchor_to": "bottom_left",
+                            "bindings": [
+                              {
+                                "binding_name": "#is_not_riding",
+                                "binding_name_override": "#visible"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "bubbles_rend_1@bubbles_renderer": {
+                            "offset": [
+                              180,
+                              -40
+                            ],
+                            "anchor_from": "bottom_left",
+                            "anchor_to": "bottom_left",
+                            "bindings": [
+                              {
+                                "binding_name": "#is_riding",
+                                "binding_name_override": "#visible"
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "horse_jump_rend@horse_jump_renderer": {
+                      "anchor_from": "bottom_middle",
+                      "anchor_to": "bottom_middle",
+                      "offset": [
+                        0,
+                        2
+                      ],
+                      "layer": 7,
+                      "bindings": [
+                        {
+                          "binding_name": "#is_riding",
+                          "binding_name_override": "#visible"
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "bindings": [
+                  {
+                    "binding_name": "#hud_visible_centered",
+                    "binding_name_override": "#visible",
+                    "binding_type": "global"
+                  }
+                ]
+              }
+            },
+            {
+              "watch_status_bar_slot@hud.watch_status_bar_slot": {}
+            },
+            {
+              "resizing_xp_bar_with_hotbar": {
+                "type": "panel",
+                "size": [
+                  "100%",
+                  9
+                ],
+                "controls": [
+                  {
+                    "empty_progress_bar@empty_progress_bar": {
+                      "size": [
+                        "100%",
+                        5
+                      ],
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
+                      "layer": 1,
+                      "controls": [
+                        {
+                          "full_progress_bar@full_progress_bar": {
+                            "size": [
+                              "100%",
+                              5
+                            ],
+                            "layer": 2
+                          }
+                        },
+                        {
+                          "progress_bar_nub@progress_bar_nub": {
+                            "size": [
+                              "100% - 10px",
+                              5
+                            ],
+                            "layer": 3
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "progress_text_label@progress_text_label": {
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "layer": 7
+                    }
+                  }
+                ],
+                "bindings": [
+                  {
+                    "binding_name": "#is_not_creative_mode",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "hotbar@hotbar_chooser": {
+                "layer": 5
+              }
+            },
+            {
+              "bottom_pad": {
+                "type": "panel",
+                "size": [
+                  "100%",
+                  2
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "centered_gui_elements_at_bottom_middle": {
+    "type": "panel",
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "controls": [
+      {
+        "exp_rend@exp_progress_bar_and_hotbar": {}
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#hud_visible_centered",
+        "binding_name_override": "#visible",
+        "binding_type": "global"
+      }
+    ]
+  },
+  "survival_item_name_text@hud.item_name_text": {
+    "$offset|default": [
+      0,
+      -26
+    ],
+    "variables": [
+      {
+        "requires": "$pocket_screen",
+        "$offset": [
+          0,
+          -14
+        ]
+      }
+    ],
+    "offset": "$offset"
+  },
+  "creative_item_name_text@hud.item_name_text": {
+    "offset": [
+      0,
+      -6
+    ]
+  },
+  "survival_above_interact_button_item_text@hud.item_name_text": {
+    "$offset|default": [
+      0,
+      -36
+    ],
+    "variables": [
+      {
+        "requires": "$pocket_screen",
+        "$offset": [
+          0,
+          -24
+        ]
+      }
+    ],
+    "offset": "$offset"
+  },
+  "creative_above_interact_button_item_text@hud.item_name_text": {
+    "offset": [
+      0,
+      -16
+    ]
+  },
+  "hud_tip_text@hud.item_name_text": {
+    "$offset|default": [
+      0,
+      -76
+    ],
+    "variables": [
+      {
+        "requires": "$pocket_screen",
+        "$offset": [
+          0,
+          -62
+        ]
+      }
+    ],
+    "offset": "$offset"
+  }
+}
