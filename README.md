@@ -8,12 +8,6 @@
 
 ---
 
-## 演示视频
-
-[![点击前往 Bilibili 观看 MCBE-WatchUI 60FPS 演示视频](docs/images/video_cover.png)](https://www.bilibili.com/video/BV1uemgz2EJP/)
-
----
-
 ## 模块总览（4 个独立包，按需组合）
 
 每个资源包职责单一、独立 UUID，通过基岩版原生 **⚙️ 齿轮子包（`subpacks`）** 切换档位，互不冲突：
