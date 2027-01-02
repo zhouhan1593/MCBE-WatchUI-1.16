@@ -108,4 +108,11 @@ python scripts/build_mcpacks.py
 
 ## License
 
-[MIT](LICENSE)
+本项目采用极其宽松的 **[MIT License](LICENSE)** 开源协议：欢迎任何人自由使用、修改、二次整合、分发或移植适配更多 Minecraft 基岩版版本。
+
+---
+
+## Credits
+
+- **创意设计 / 实机测试 / 维护**：[zhouhan1593](https://github.com/zhouhan1593)（Bilibili：周涵Ryzen）
+- **AI 协作开发 / 图标设计 / 宣传片与封面制作**：**✨ Proudly co-created with Gemini 4**
