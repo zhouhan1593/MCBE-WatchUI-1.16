@@ -1,8 +1,18 @@
 # MCBE-WatchUI
 
-![MCBE-WatchUI 宣传头图](docs/images/banner.png)
+[![MCBE-WatchUI 宣传头图](docs/images/banner.png)](https://www.bilibili.com/video/BV1uemgz2EJP/)
+
+> 📺 **Bilibili 1080P 60FPS 完整演示视频**：[点击观看 `BV1uemgz2EJP`](https://www.bilibili.com/video/BV1uemgz2EJP/)
 
 专为 **Minecraft Bedrock Edition（Android 智能手表 / 小屏 / 方屏设备）** 设计的模块化 JSON UI 资源包套件（当前首发适配 **1.16.221**，后续将持续扩展更多基岩版版本适配），同样支持手机、平板与 WSA 多分辨率自适应。
+
+---
+
+## 演示视频
+
+[![点击前往 Bilibili 观看 MCBE-WatchUI 60FPS 演示视频](docs/images/video_cover.png)](https://www.bilibili.com/video/BV1uemgz2EJP/)
+
+👉 [前往 Bilibili 观看完整 60FPS 演示视频（BV1uemgz2EJP）](https://www.bilibili.com/video/BV1uemgz2EJP/)
 
 ---
 
