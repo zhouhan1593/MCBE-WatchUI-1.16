@@ -1,5 +1,7 @@
 # MCBE-WatchUI
 
+![MCBE-WatchUI 宣传头图](docs/images/banner.png)
+
 专为 **Minecraft Bedrock Edition（Android 智能手表 / 小屏 / 方屏设备）** 设计的模块化 JSON UI 资源包套件（当前首发适配 **1.16.221**，后续将持续扩展更多基岩版版本适配），同样支持手机、平板与 WSA 多分辨率自适应。
 
 ---
