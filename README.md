@@ -12,12 +12,12 @@
 
 每个资源包职责单一、独立 UUID，通过基岩版原生 **⚙️ 齿轮子包（`subpacks`）** 切换档位，互不冲突：
 
-| 序号 | 资源包名称 | 文件名 | ⚙️ 齿轮滑块选项 | 作用说明 |
-| :-: | :--- | :--- | :--- | :--- |
-| 1 | **WatchStatusBar (底部状态条)** | `WatchStatusBar.mcpack` | 无滑块 | 将携带版 UI 顶部左右角的血量、护甲、饥饿、氧气泡、坐骑血量/跳跃条迁移到快捷栏与经验条正上方；自动检测下方是否启用原版 / 单排 5 格 / 双排 5×2 与右移偏移，并处理携带版穿甲下移防重叠 |
-| 2 | **WatchHotbarOffset (快捷栏右移)** | `WatchHotbarOffset.mcpack` | `+0.5` / `+1.0` / `+1.5` / `+2.0` 格 | 专为 320×320 等小屏设备避开左下角方向键；按快捷栏真实单格宽百分比动态右移（单排 6 列按 `1/6`，双排 5 列按 `1/5`），快捷栏、经验条、物品名与状态条整体同步移动 |
-| 3 | **WatchHotbar (快捷栏)** | `WatchHotbar.mcpack` | `单排 5 格` / `双层 5×2`（默认） | 原生 `grid + grid_position` 网格实现多屏自适应大格快捷栏（5×2 容纳 9 槽位 + `...` 背包按钮；单排 5 格容纳前 5 槽位 + `...`），内置 `input_panel` 防触控穿透盾（彻底解决十字准星模式下点上排顺带放方块/回弹），经典 UI 状态条同步自适应 |
-| 4 | **WatchClassicUI (经典UI放大)** | `WatchClassicUI.mcpack` | `方案 2 (单格 28)` / `方案 1 (单格 24，默认)` | 经典 UI **全容器自适应放大**：背包与工作台支持齿轮切换方案 1（24）/ 方案 2（28），修复三态布局切换（配方书+背包 / 纯背包居中 / 创造全宽与底部快捷栏）；箱子/大箱/末影箱/潜影盒/木桶、熔炉/高炉/烟熏炉、漏斗/发射器/投掷器、铁砧、附魔台、酿造台、砂轮、锻造台、信标、马/驴/羊驼物品栏、制图台、切石机、织布机、村民交易全部自适应铺满屏幕 |
+| 图标 | 资源包 | ⚙️ 齿轮选项 | 作用说明 |
+| :-: | :--- | :--- | :--- |
+| <img src="packs/WatchStatusBar_116/pack_icon.png" width="48" alt="WatchStatusBar" /> | **WatchStatusBar**<br>（底部状态条）<br>`WatchStatusBar.mcpack` | 无滑块 | 将携带版顶部两角的血量、护甲、饥饿、氧气泡与坐骑条迁移至经验条正上方。<br>自动检测原版 / 单排 5 格 / 双排 5×2 及右移偏移，支持穿甲防重叠。 |
+| <img src="packs/WatchHotbarOffset_116/pack_icon.png" width="48" alt="WatchHotbarOffset" /> | **WatchHotbarOffset**<br>（快捷栏右移）<br>`WatchHotbarOffset.mcpack` | `+0.5` / `+1.0`<br>`+1.5` / `+2.0` 格 | 专为 `320×320` 等小方屏避开左下角方向键。<br>按快捷栏真实单格宽百分比动态右移（单排按 `1/6`，双排按 `1/5`），经验条、物品名与状态条整体同步移动。 |
+| <img src="packs/WatchHotbar_116/pack_icon.png" width="48" alt="WatchHotbar" /> | **WatchHotbar**<br>（快捷栏）<br>`WatchHotbar.mcpack` | `单排 5 格`<br>`双层 5×2`（默认） | 原生 `grid + grid_position` 多屏自适应大格快捷栏（5×2 容纳 9 槽位 + `...`；单排容纳 5 槽位 + `...`）。<br>内置 `input_panel` 防触控穿透盾，彻底解决点上排顺带放方块 / 回弹。 |
+| <img src="packs/WatchClassicUI_116/pack_icon.png" width="48" alt="WatchClassicUI" /> | **WatchClassicUI**<br>（经典 UI 放大）<br>`WatchClassicUI.mcpack` | `方案 1 · 24px`（默认）<br>`方案 2 · 28px` | 经典 UI **全容器自适应放大**：背包与工作台支持 24px / 28px 切换并修复三态布局。<br>箱子、大箱、末影箱、潜影盒、木桶、熔炉类、漏斗、发射/投掷器、铁砧、附魔台、酿造台、砂轮、锻造台、信标、坐骑、制图台、切石机、织布机、村民交易全部铺满屏幕。 |
 
 ---
 
